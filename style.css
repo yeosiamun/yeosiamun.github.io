@@ -13,3 +13,4 @@ li { margin: 6px 0; }
 a { color: inherit; text-underline-offset: 3px; }
 a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 .small { font-size: 14px; }
+.lang { text-align: right; margin: -16px 0 8px; }
